@@ -1,0 +1,17 @@
+<!DOCTYPE html>
+<html lang = "es">
+    <meta charset = "UTF-8">
+    <title>MCcode</title>
+</head>
+<body>
+    <h1>Bienvenido a la pagina de compras</h1>
+    <h2>De MCcode</h2>
+    <p>Somos un equipo de estudiantes del Colegio Enrique Arreguin del grupo 5toA</p>
+    <p>Miguel Pinzon es ingenioso</p>
+    <p>Manuel Ceceña es persistente</p>
+    <P>César Pellegrini es perseverante</P>
+    <p>Carolina Díaz es responsable</p>
+    <button type = "button" onclick = " ">registrarse</button>
+    <button type = "button" onclick = " ">iniciar sesión</button>
+    </body>
+    </html>
