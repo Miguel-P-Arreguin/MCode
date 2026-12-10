@@ -72,26 +72,26 @@
             
             <!-- Campo 1: username_usuario (Texto) -->
             <div class="form-group">
-                <label for="nombre_completo">Nombre Completo:</label>
-                <input type="text" id="nombre_completo" name="nombre_completo" required placeholder="Ej. Ana Martínez">
+                <label for="username_usuario">Nombre de usuario:</label>
+                <input type="text" id="username_usuario" name="username_usuario" required placeholder="Ej. carolinadiaz_31">
             </div>
 
             <!-- Campo 2: nombre_usuario (Texto) -->
             <div class="form-group">
-                <label for="correo_electronico">Correo Electrónico:</label>
-                <input type="email" id="correo_electronico" name="correo_electronico" required placeholder="ejemplo@dominio.com">
+                <label for="nombre_usuario">Ingresa tu nombre real:</label>
+                <input type="text" id="nombre_usuario" name="nombre_usuario" required placeholder="Ej: Carolina>
             </div>
 
             <!-- Campo 3: apellido_usuario (Texto) -->
             <div class="form-group">
-                <label for="edad">Edad:</label>
-                <input type="number" id="edad" name="edad" min="10" max="99" required placeholder="17">
+                <label for="apellido_usuario">Ingresa tu apellido real:</label>
+                <input type="apellido_usuario" id="apellido_usuario" name="apellido_usuario" min="10" max="99" required placeholder="Díaz">
             </div>
 
             <!-- Campo 4: correo_electronico_usuario (Texto) -->
             <div class="form-group">
-                <label for="motivo_visita">Motivo de la Visita:</label>
-                <select id="motivo_visita" name="motivo_visita" required>
+                <label for="correo_electronico_usuario">Correo electrónico:</label>
+                <select id="correo_electronico_usuario" name="correo_electronico_usuario" required>
                     <option value="" disabled selected>Seleccione una opción</option>
                     <option value="Asesoría Académica">Asesoría Académica</option>
                     <option value="Uso de Laboratorio">Uso de Laboratorio</option>
@@ -102,21 +102,21 @@
 
             <!-- Campo 5: contrasena_usuario (Texto) -->
             <div class="form-group checkbox-group">
-                <input type="checkbox" id="acepta_reglamento" name="acepta_reglamento" value="si" required>
-                <label for="acepta_reglamento" style="font-weight: normal;">Acepto el reglamento interno del laboratorio</label>
+                <input type="contrasena_usuario" id="contrasena_usuario" name="contrasena_usuario" value="si" required>
+                <label for="contrasena_usuario" style="font-weight: normal;">Contraseña</label>
               
             </div>
      
             <!-- Campo 6: edad_usuario (int4) -->
             <div class="form-group">
-                <label for="correo_electronico">Correo Electrónico:</label>
-                <input type="email" id="correo_electronico" name="correo_electronico" required placeholder="ejemplo@dominio.com">
+                <label for="edad_usuario">Edad de usuario:</label>
+                <input type="email" id="edad_usuario" name="edad_usuario" required placeholder="Ej: 17">
             </div>
 
             <!-- Campo 7: nivel_usuario (int8) -->
             <div class="form-group">
-                <label for="correo_electronico">Correo Electrónico:</label>
-                <input type="email" id="correo_electronico" name="correo_electronico" required placeholder="ejemplo@dominio.com">
+                <label for="nivel_usuario">Nivel de usuario:</label>
+                <input type="nivel_usuario" id="nivel_usuario" name="nivel_usuario" required placeholder="Ej: ---">
             </div>
             <button type="submit">Registrar en Supabase</button>
         </form>
