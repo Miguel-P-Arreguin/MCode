@@ -24,11 +24,10 @@ def inicio():
 def guardar():
     try:
         # 1. Obtención de datos del formulario HTML
-        nombre_completo = request.form.get('nombre_completo')
-        correo_electronico = request.form.get('correo_electronico')
-        edad_texto = request.form.get('edad')
-        motivo_visita = request.form.get('motivo_visita')
-        acepta_reglamento_valor = request.form.get('acepta_reglamento')
+        stock = request.form.get('stock')
+        precio_producto = request.form.get('precio_producto')
+        nombre_completo = request.form.get('nombre_producto')
+        pago_producto = request.form.get('pago_producto')
 
         # 2. Conversión explícita de tipos de datos (Casting)
         # Convertir la edad enviada como texto a número entero
@@ -39,15 +38,14 @@ def guardar():
 
         # 3. Construcción del diccionario (Llaves deben coincidir exactamente con Supabase)
         datos = {
+            "stock": stock,
+            "precio_producto": precio_producto,
             "nombre_completo": nombre_completo,
-            "correo_electronico": correo_electronico,
-            "edad": edad_entero,
-            "motivo_visita": motivo_visita,
-            "acepta_reglamento": acepta_reglamento_bool
+            "pago_producto": pago_producto,
         }
 
         # 4. Inserción de datos en la tabla de Supabase
-        respuesta = supabase.table('registros_visitantes').insert(datos).execute()
+        respuesta = supabase.table('registro_ventas').insert(datos).execute()
 
         # Retornar vista con mensaje de éxito
         return render_template('index.html', mensaje="¡Registro guardado exitosamente en Supabase!", error=False)
